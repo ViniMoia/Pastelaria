@@ -1,0 +1,964 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*VARIAVEIS*/
+:root{
+    --color-red: rgb(240, 181, 38);
+    --color-orange: rgb(128, 0, 0);
+}
+
+/*CSS RESET*/
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.5s;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/*HEADER*/
+header{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-red);
+    position: fixed;
+    z-index: 99;
+}
+
+
+.link-logo{
+    margin: 5%;
+    margin-bottom: 5%;
+    margin-top: 5.5%;
+    
+}
+
+.logo{
+    width: 85px;
+    height: 80px;
+}
+
+.logo:hover{
+    transform: scale(1.05);
+}
+
+.navbar{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.hamburger{
+    display: none;
+    border: none;
+    background: none;
+    border-top: 3px solid #fff;
+    cursor: pointer;
+    z-index: 97;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: " ";
+    display: block;
+    width: 30px;
+    height: 3px;
+    background: #fff;
+    margin-top: 5px;
+}
+
+.menu{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.txt-header{
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    position: relative;
+}
+
+.txt-header:hover{
+    color:var(--color-orange)
+}
+
+.txt-header::after{
+    content: " ";
+    width: 0%;
+    height: 2px;
+    background-color:var(--color-orange);
+    position: absolute;
+    bottom:0;
+    left: 0;
+    transition: 0.5s ease-in-out;
+}
+
+.txt-header:hover:after{
+    width: 100%;
+}
+
+
+
+/*MAIN BANNER*/
+.banner-main{
+    width: 100%;
+    height: 100dvh;
+    background-image: url(./midia/Banner/cestapasteis.png);
+    background-position: 50% 10%;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.sombra{
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.4);
+}
+
+.main-txt{
+    width: 45%;
+    height: 70%;
+    margin-top: 10%;
+    margin-left: 5%;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+
+.tilte-main{
+    font-size: 4rem;
+}
+
+
+.texto-main{
+    font-size: 2.5rem;
+    font-weight: 250;
+    margin-top: 4%;
+}
+
+.div-btn-main{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-main{
+    color: #fff;
+    width: 200px;
+    height: 60px;
+    background-color: var(--color-red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-top: 5%;
+}
+
+.btn-main:hover{
+    background-color: #fff;
+    color: black;
+}
+
+/*PASTÉS*/
+.Pastel{
+    background-color: var(--color-orange);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Título*/
+.div-title{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-orange);
+}
+
+.title-pastel{
+    color: #fff;
+    font-size: 3rem;
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+
+/*Div Grid Pastel*/
+.div-grid-pastel{
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    background-color: var(--color-orange);
+    
+}
+
+/*Cards*/
+.crad{
+    width: 500px;
+    height: 170px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-red);
+    border-radius: 10px;
+   margin: 3% 3%;
+}
+
+.crad:hover{
+    transform: scale(1.05);
+}
+
+/*Card Imagem*/
+.img-card{
+    width: 38%;
+    height: 100%;
+    background-image: url(./midia/Banner/cestapasteis.png);
+    background-position: 50% 50%;
+    background-size: cover;
+   border-radius: 10px;
+}
+
+/*Imagem*/
+.txt-card{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+}
+
+.title-card{
+    margin-top: 5%;
+    color: #fff;
+}
+
+.texto-card{
+    margin-top: 2%;
+    color: #fff;
+}
+
+.btn-card{
+    width: 45%;
+    height: 40px;
+    background-color: var(--color-orange);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border-radius: 50px;
+    margin-top: 3%;
+    cursor: pointer;
+}
+
+.btn-card:hover{
+    background-color: #fff;
+    color: black;
+}
+
+
+#Adicionais{
+    border-top: 1px solid gray;
+}
+
+
+/*ADICIONAIS*/
+
+.div-title-Adicional{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-red);
+}
+
+/*Div Grid Adicional*/
+.div-grid-Adicional{
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    background-color: var(--color-red);
+    
+}
+
+/*Cards Adicional*/
+.crad-Adicional{
+    width: 500px;
+    height: 170px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-orange);
+    border-radius: 10px;
+   margin: 3% 3%;
+}
+
+.crad-Adicional:hover{
+    transform: scale(1.05);
+}
+
+.btn-card-adicional{
+    width: 45%;
+    height: 40px;
+    background-color: var(--color-red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border-radius: 50px;
+    margin-top: 3%;
+    cursor: pointer;
+}
+
+.btn-card-adicional:hover{
+    background-color: #fff;
+    color: black;
+}
+
+#batatas{
+    border-top: 3px sold grey;
+}
+
+footer{
+    background-color: var(--color-orange);
+}
+
+.div-footer{
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    column-gap: 15%;
+}
+
+.endereco{
+    width: 20%;
+    display: flex;
+    justify-content: space-between;
+    margin: 5%;
+}
+
+.div-endereco{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.txt-footer{
+    color: #fff;
+}
+
+.icon-footer{
+    width: 50px;
+    height: 50px;
+}
+
+.icon-footer:hover{
+    transform: scale(1.05);
+}
+
+
+.div-logo-footer{
+    margin-right: 15%;
+
+}
+
+.logo-footer{
+    width: 180px;
+    height: 180px;
+    margin-top: 20%;
+    
+}
+
+.logo-footer:hover{
+    transform: scale(1.05);
+}
+
+.contato{
+    width: 12%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    margin-right: 5%;
+}
+
+.div-icon-footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    margin-right: 1px;
+}
+
+
+.icon-contato{
+    width: 50px;
+    height: 50px;
+}
+
+.icon-contato:hover{
+    transform: scale(1.05);
+}
+
+
+
+/*IMAGENS PASTEL*/
+
+/*Imagem pastel 2*/
+.pa2{
+    background-image: url(./midia/Pastel/frango.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Imagem pastel 3*/
+.pa3{
+    background-image: url(./midia/Pastel/calabresa.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 4*/
+.pa4{
+    background-image: url(./midia/Pastel/queijo2.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 5*/
+.pa5{
+    background-image: url(./midia/Pastel/queijo.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 5*/
+.pa5{
+    background-image: url(./midia/Pastel/queijo.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 6*/
+.pa6{
+    background-image: url(./midia/Pastel/misto.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Imagem pastel 7*/
+.pa7{
+    background-image: url(./midia/Pastel/hotdog.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Imagem pastel 8*/
+.pa8{
+    background-image: url(./midia/Pastel/pizza.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 9*/
+.pa9{
+    background-image: url(./midia/Pastel/paulista.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 10*/
+.pa10{
+    background-image: url(./midia/Pastel/calabresa.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Imagem pastel 10*/
+.pa10{
+    background-image: url(./midia/Pastel/calabresa.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 11*/
+.pa11{
+    background-image: url(./midia/Pastel/camrãochees.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 12*/
+.pa12{
+    background-image: url(./midia/Pastel/paraense.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 13*/
+.pa13{
+    background-image: url(./midia/Pastel/calabacon.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 14*/
+.pa14{
+    background-image: url(./midia/Pastel/palmito.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 15*/
+.pa15{
+    background-image: url(./midia/Pastel/petisco.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 16*/
+.pa16{
+    background-image: url(./midia/Pastel/charque.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 17*/
+.pa17{
+    background-image: url(./midia/Pastel/egua.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 18*/
+.pa18{
+    background-image: url(./midia/Pastel/camrãochees.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Imagem pastel 19*/
+.pa19{
+    background-image: url(./midia/Pastel/teteu.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/* IMAGENS PASTEL*/
+
+/*IMAGENS ADICIONAIS*/
+
+
+
+/*Img Adicionais 1*/
+
+.ad1{
+    background-image: url(/midia/Adicionais/Azeitonas.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 2*/
+.ad2{
+    background-image: url(./midia/Adicionais/calabresa.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 3*/
+.ad3{
+    background-image: url(./midia/Adicionais/catupiri.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 4*/
+.ad4{
+    background-image: url(./midia/Adicionais/cheddar.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 5*/
+.ad5{
+    background-image: url(./midia/Adicionais/creamC.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Img Adicionais 6*/
+.ad6{
+    background-image: url(./midia/Adicionais/cheese.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 7*/
+.ad7{
+    background-image: url(./midia/Adicionais/presunto.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Adicionais 8*/
+.ad8{
+    background-image: url(/midia/Adicionais/bacon.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Img Adicionais 9*/
+.ad9{
+    background-image: url(./midia/Adicionais/palmito.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*IMAGENS ADICIONAIS*/
+
+/*IMAGENS BEBIDAS*/
+
+/*Img Bebidas 1*/
+.be1{
+    background-image: url(./midia/Bebidas/Refrigerante.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+/*Img Bebidas 2*/
+.be2{
+    background-image: url(./midia/Bebidas/coca1l.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Bebidas 3*/
+.be3{
+    background-image: url(./midia/Bebidas/guarana.jpeg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Bebidas 4*/
+.be4{
+    background-image: url(./midia/Bebidas/suco300ml.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Bebidas 5*/
+.be5{
+    background-image: url(./midia/Bebidas/agua.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Bebidas 6*/
+.be6{
+    background-image: url(./midia/Bebidas/cerveja.png);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Bebidas 7*/
+.be7{
+    background-image: url(./midia/Bebidas/longnek.jpg);
+    background-position: 80% 50%;
+    background-size: cover;
+}
+
+/*IMAGENS BEBIDAS*/
+
+/*IMAGENS BATATAS*/
+
+/*Img Batatas 1*/
+.bta1{
+    background-image: url(./midia/Batatas/batata.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Batatas 1*/
+.bta2{
+    background-image: url(./midia/Batatas/batataGrande.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+/*Img Batatas 1*/
+.bta3{
+    background-image: url(./midia/Batatas/batabaBacon.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+
+
+
+
+
+@media (max-width: 1300px) {
+
+/*MAIN MIDIA-1300*/
+.main-txt{
+    width: 60%;
+}
+
+.tilte-main{
+    font-size: 3rem;
+}
+
+.texto-main{
+    font-size: 2rem;
+}
+
+/*MAIN MIDIA-1300*/
+
+
+/*GRID 1 MIDIA-1300*/
+.div-grid-pastel{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+}
+
+/*GRID 1 MIDIA-1300*/
+
+
+
+/*GRID 2 MIDIA-1300*/
+.div-grid-Adicional{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+}
+/*GRID 2 MIDIA-1300*/
+
+
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+
+    
+/*HEADER MDIA-768*/
+
+header{
+    width: 100dvw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+
+.hamburger{
+    display: block;
+    
+}
+
+.menu{
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--color-red);
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    align-items: center;
+    gap:0;
+    clip-path: circle(100px at 90%  -15%);
+    transition: 1s ease-out;
+    pointer-events: none;
+}
+
+.navbar.active .menu{
+    clip-path: circle(1500px at 90% -15%);
+    pointer-events: all;
+}
+
+
+.link-logo{
+    display: flex;
+    z-index: 98;
+}
+
+.logo{
+    
+}
+
+/*HEADER MDIA-768*/
+
+/*BANNER MAIN MIDIA-768*/
+
+.banner-main{
+    width: 100dvw;
+    height: 100dvh;
+    background-size: cover;
+    background-position: 50% 10%;
+}
+
+.sombra{
+    width: 100dvw;
+    height: 100dvh;
+}
+
+
+.main-txt{
+   width: 85%;
+   margin-top: 30%;
+}
+
+.tilte-main{
+    font-size: 2.5rem;
+}
+
+
+.texto-main{
+    font-size: 1.5rem
+}
+
+/*BANNER MAIN MIDIA-768*/
+
+
+/*GRID 1 MIDIA-768*/
+
+.div-grid-pastel{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+
+
+.crad{
+    width: 90dvw;
+}
+
+
+/*GRID 1 MIDIA-768*/
+
+
+
+/*GRID 2 MIDIA-768*/
+
+.div-grid-Adicional{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+
+.crad-Adicional{
+    width: 90dvw;
+}
+
+
+/*BOTÃO 1 MIDIA-768*/
+
+.btn-card{
+    font-size: 0.75rem;
+    height: 35px;
+}
+
+
+/*BOTÃO 1 MIDIA-768*/
+
+
+
+/*BOTÃO 2 MIDIA-768*/
+.btn-card-adicional{
+    font-size: 0.75rem;
+    height: 35px;
+}
+
+/*BOTÃO 2 MIDIA-768*/
+
+
+/*FOOTER MIDIA-768*/
+
+
+.div-footer{
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-footer{
+    width: 130px;
+    height: 130px;
+}
+
+
+.icon-footer{
+    width: 40px;
+    height: 40px;
+}
+
+
+.endereco{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-logo-footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.logo-footer{
+    margin-top: 10%;
+}
+
+.contato{
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 10%;
+
+}
+
+
+
+.txt-footer{
+    font-size: 0.7rem;
+}
+
+
+.div-icon-footer{
+    
+}
+
+.icon-contato{
+    width: 40px;
+    height: 40px;
+}
+
+
+/*FOOTER MIDIA-768*/
+}
